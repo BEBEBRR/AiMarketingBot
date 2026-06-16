@@ -1,0 +1,28 @@
+# .env файл с конфиденциальными данными
+.env
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.sln.iml
+
+# Rider
+.idea/
+*.sln.iml
+
+# macOS
+.DS_Store
+
+# NuGet
+packages/
+.nuget/
+
+# Temp files
+*.tmp
+*.temp
